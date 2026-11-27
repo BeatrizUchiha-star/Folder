@@ -1,0 +1,172 @@
+p {
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    background-color: #0d0d0d;
+    color: #fff;
+}
+
+header {
+    background: linear-gradient(90deg,#0a1f44,#0165d8);
+    text-align: center;
+    padding:60px 20px;
+   
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.logo {
+    height: 60;
+    width: auto;
+}
+
+.texto-header {
+  text-align: left;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+    color: #c0c0c0;
+}
+
+section {
+    padding:60px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2 {
+    color: #2d89ef;
+    margin-bottom: 20px;
+}
+
+.servicos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.escolhas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-left: 4px solid #2d89ef;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.contato {
+    text-align: center;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #2d89ef;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #1b5fa7;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    color: #c0c0c0;
+    font-size: 14px;
+}
+
+/* BOTÃO WHATSAPP */
+.whatsapp-float {
+    cursor: pointer;
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 20px;
+   
+    background-color: #25d366;
+    color: white;
+    font-size: 30px;
+    border-radius: 50%;
+
+    text-align: center;
+    line-height: 60px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    z-index: 1000;
+    text-decoration: none;
+    animation: PulseOnline 1.5s infinite;
+}
+
+/* imagem do ícone */
+.whatsapp-float img {
+  width: 47px;
+  height: 47px;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    animation: none;
+}
+
+/* bolinha online */
+.online {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 12px;
+  height: 12px;
+  background: #00ff00;
+  border-radius: 50%;
+  border: 2px solid white;
+  animation: pulseOnline 1.5s infinite;
+}
+
+@keyframes PulseOnline {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37,211,102, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(37,211,102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37,211,102, 0);
+    }
+}
+
+/* RESPONSIVO */
+    @media (max-width: 600px) {
+    header h1 {
+    font-size: 1.8rem;
+    }
+}
